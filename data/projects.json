@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-23",
+  "updated": "2026-12-07",
   "projects": [
     {
       "title": "EduRoboSim — образовательный 3D-симулятор робототехники",
@@ -323,6 +323,40 @@
         {
           "label": "Демо",
           "url": "https://vanya890.github.io/AI-GPT-Game/"
+        }
+      ],
+      "visibility": "public",
+      "evidence_status": "repository-reviewed"
+    },
+    {
+      "id": "aifriend",
+      "title": "AIFriend — Telegram AI-ассистент с персонажем Layla",
+      "category": "AI и автоматизация",
+      "period": "Личный проект · ноябрь–декабрь 2026",
+      "description": "Telegram AI-ассистент с автоматическим персонажем Layla на событийной архитектуре Cloudflare Workers. Использует Groq API для текстовой генерации, анализа изображений и обработки аудио/видео; сохраняет историю диалогов и изолированную память пользователей в Cloudflare D1.",
+      "highlights": [
+        "Реализован webhook-приём обновлений Telegram с идемпотентной очередью обработки через Cloudflare Queues",
+        "Используются Durable Objects для последовательной обработки сообщений в рамках каждого чата",
+        "Разработано хранение истории, состояния inbox/outbox, сводок диалогов и пользовательской памяти в Cloudflare D1",
+        "Подключена маршрутизация Groq-моделей для текста, изображений, распознавания речи, аудиоперевода и генерации речи",
+        "Добавлена обработка публикаций и обсуждений Telegram-каналов, медиа и связанных веток обсуждения",
+        "Настроены GitHub Actions для CI, регрессионных тестов и развёртывания Worker"
+      ],
+      "stack": [
+        "JavaScript",
+        "Cloudflare Workers",
+        "Durable Objects",
+        "Cloudflare Queues",
+        "Cloudflare D1",
+        "Groq API",
+        "Telegram Bot API",
+        "GitHub Actions",
+        "Node.js"
+      ],
+      "links": [
+        {
+          "label": "Исходный код",
+          "url": "https://github.com/vanya890/AIFriend"
         }
       ],
       "visibility": "public",
